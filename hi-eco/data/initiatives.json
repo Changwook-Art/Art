@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:03:30.492Z",
+  "generatedAt": "2026-11-30T16:44:58.701Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -93,7 +93,7 @@
       ],
       "published": null,
       "feedbackStart": "2026-11-04T14:42:25Z",
-      "feedbackEnd": "2027-01-24T23:59:59Z",
+      "feedbackEnd": "2027-01-25T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770"
     },
@@ -7689,6 +7689,24 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13292"
     },
     {
+      "id": 13202,
+      "title": "Ecodesign requirements for space heaters and combination (review)",
+      "reference": "Ares(2021)5597182",
+      "actType": "PROP_REG",
+      "stage": "ACTIVE",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13202"
+    },
+    {
       "id": 19734,
       "title": "Network Code on Demand Response",
       "reference": "Ares(2026)10417160",
@@ -8390,42 +8408,6 @@
       "feedbackEnd": "2026-01-23T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13205"
-    },
-    {
-      "id": 13202,
-      "title": "Ecodesign requirements for space heaters and combination (review)",
-      "reference": "Ares(2021)5597182",
-      "actType": "REG",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2025-11-28T17:32:17Z",
-      "feedbackEnd": "2026-01-23T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13202"
-    },
-    {
-      "id": 13204,
-      "title": "Energy labelling requirements for water heaters and tanks (review/rescaling)",
-      "reference": "Ares(2021)5601044",
-      "actType": "REG_DEL",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2025-11-28T17:32:33Z",
-      "feedbackEnd": "2026-01-23T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13204"
     },
     {
       "id": 14251,
@@ -9370,6 +9352,24 @@
       "feedbackEnd": "2018-01-31T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1237"
+    },
+    {
+      "id": 13204,
+      "title": "Energy labelling requirements for water heaters and tanks (review/rescaling)",
+      "reference": "Ares(2021)5601044",
+      "actType": "REG_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13204"
     },
     {
       "id": 14307,
