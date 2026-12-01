@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:44:58.701Z",
+  "generatedAt": "2026-12-01T23:40:16.815Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -1195,27 +1195,6 @@
       "feedbackEnd": "2026-08-05T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14509"
-    },
-    {
-      "id": 16392,
-      "title": "European ocean research and innovation strategy",
-      "reference": "Ares(2026)309281",
-      "actType": "COMMUNIC",
-      "stage": "PLANNING_WORKFLOW",
-      "topics": [
-        "Environment",
-        "Food safety",
-        "Maritime affairs and fisheries",
-        "Research and innovation"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": "2026-06-15T11:56:20Z",
-      "feedbackEnd": "2026-08-02T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16392"
     },
     {
       "id": 16276,
@@ -2800,10 +2779,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14857"
     },
     {
-      "id": 2137,
-      "title": "Clarifying the application of REACH registration and data-sharing provisions after the deadline for phase-in substances",
-      "reference": "Ares(2019)1957652",
-      "actType": "REG_IMPL",
+      "id": 18053,
+      "title": "Deforestation - Amendments, simplifications, and technical fixes to Annex I",
+      "reference": "Ares(2026)4548384",
+      "actType": "REG_DEL",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2815,7 +2794,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/2137"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18053"
     },
     {
       "id": 11676,
@@ -3752,6 +3731,27 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14420"
+    },
+    {
+      "id": 16392,
+      "title": "European ocean research and innovation strategy",
+      "reference": "Ares(2026)309281",
+      "actType": "COMMUNIC",
+      "stage": "ABANDONED",
+      "topics": [
+        "Environment",
+        "Food safety",
+        "Maritime affairs and fisheries",
+        "Research and innovation"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16392"
     },
     {
       "id": 16552,
