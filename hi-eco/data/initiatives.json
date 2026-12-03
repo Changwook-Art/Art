@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:40:16.815Z",
+  "generatedAt": "2026-12-03T04:47:43.362Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,7 +21,7 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 616,
+    "total": 617,
     "open": 6
   },
   "initiatives": [
@@ -132,6 +132,24 @@
       "feedbackEnd": "2027-02-28T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17873"
+    },
+    {
+      "id": 19936,
+      "title": "European heatwave plan",
+      "reference": "Ares(2026)11021182",
+      "actType": "COMMUNIC",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936"
     },
     {
       "id": 19412,
@@ -2779,10 +2797,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14857"
     },
     {
-      "id": 18053,
-      "title": "Deforestation - Amendments, simplifications, and technical fixes to Annex I",
-      "reference": "Ares(2026)4548384",
-      "actType": "REG_DEL",
+      "id": 2137,
+      "title": "Clarifying the application of REACH registration and data-sharing provisions after the deadline for phase-in substances",
+      "reference": "Ares(2019)1957652",
+      "actType": "REG_IMPL",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2794,7 +2812,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18053"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/2137"
     },
     {
       "id": 11676,
@@ -8580,24 +8598,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14250"
     },
     {
-      "id": 14717,
-      "title": "EU Fusion Strategy",
-      "reference": "Ares(2025)4427294",
-      "actType": "COMMUNIC",
-      "stage": "PLANNING_WORKFLOW",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2025-06-03T08:56:10Z",
-      "feedbackEnd": "2025-07-01T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14717"
-    },
-    {
       "id": 13998,
       "title": "Energy labelling of low temperature heat emitters",
       "reference": "Ares(2023)7024105",
@@ -9352,6 +9352,24 @@
       "feedbackEnd": "2018-01-31T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1237"
+    },
+    {
+      "id": 14717,
+      "title": "EU Fusion Strategy",
+      "reference": "Ares(2025)4427294",
+      "actType": "COMMUNIC",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14717"
     },
     {
       "id": 13204,
