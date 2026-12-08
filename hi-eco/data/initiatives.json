@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:51:05.601Z",
+  "generatedAt": "2026-12-08T16:29:30.637Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -1195,24 +1195,6 @@
       "feedbackEnd": "2026-08-10T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18072"
-    },
-    {
-      "id": 14509,
-      "title": "Electrical equipment - lead and cadmium in certain electric and electronic components (RoHS exemption)",
-      "reference": "Ares(2025)468821",
-      "actType": "DIR_DEL",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": "2026-07-08T18:48:00Z",
-      "feedbackEnd": "2026-08-05T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14509"
     },
     {
       "id": 16276,
@@ -2618,6 +2600,24 @@
       "feedbackEnd": "2017-10-17T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1099"
+    },
+    {
+      "id": 14509,
+      "title": "Electrical equipment - lead and cadmium in certain electric and electronic components (RoHS exemption)",
+      "reference": "Ares(2025)468821",
+      "actType": "DIR_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14509"
     },
     {
       "id": 14712,
