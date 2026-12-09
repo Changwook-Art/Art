@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:29:30.637Z",
+  "generatedAt": "2026-12-09T18:47:07.652Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,7 +21,7 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 617,
+    "total": 619,
     "open": 6
   },
   "initiatives": [
@@ -132,6 +132,42 @@
       "feedbackEnd": "2027-02-28T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17873"
+    },
+    {
+      "id": 20038,
+      "title": "Hazardous substances – exemption for mercury in lighting and other electric and electronic components.",
+      "reference": "Ares(2026)11301485",
+      "actType": "DEC_DEL",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20038"
+    },
+    {
+      "id": 20016,
+      "title": "Amendment of Regulation (EU) (EC) No 1205/2008 (metadata)",
+      "reference": "Ares(2026)11266653",
+      "actType": "REG_IMPL",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20016"
     },
     {
       "id": 19936,
@@ -2761,9 +2797,9 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13546"
     },
     {
-      "id": 14051,
-      "title": "The protection of waters against pollution caused by nitrates from agricultural sources – Evaluation",
-      "reference": "EvaluationNitratesDirectiveSurvey",
+      "id": 1912,
+      "title": "Legislation on end-of-life vehicles - evaluation",
+      "reference": "Ares(2018)4731779",
       "actType": "SWD",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
@@ -2776,13 +2812,13 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14051"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1912"
     },
     {
-      "id": 14857,
-      "title": "Batteries regulation - List of exempted products from the general removability and replaceability requirements",
-      "reference": "Ares(2025)7729422",
-      "actType": "REG_DEL",
+      "id": 2011,
+      "title": "Amending annexes to REACH regulation",
+      "reference": "Ares(2018)2937758",
+      "actType": "REG",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2794,7 +2830,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14857"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/2011"
     },
     {
       "id": 2137,
