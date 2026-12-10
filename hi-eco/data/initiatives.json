@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:47:07.652Z",
+  "generatedAt": "2026-12-10T20:44:22.496Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -4265,24 +4265,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16772"
     },
     {
-      "id": 19225,
-      "title": "Approval of unilateral extension of ETS1 scope by Sweden",
-      "reference": "Ares(2026)8456971",
-      "actType": "DEC_DEL",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Climate action"
-      ],
-      "topicCodes": [
-        "CLIMA"
-      ],
-      "published": null,
-      "feedbackStart": "2026-10-19T12:17:31Z",
-      "feedbackEnd": "2026-11-16T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19225"
-    },
-    {
       "id": 14549,
       "title": "EU emissions trading system for maritime, aviation and stationary installations, and market stability reserve - review",
       "reference": "Ares(2025)1583154",
@@ -5232,6 +5214,24 @@
       "feedbackEnd": "2017-08-02T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1350"
+    },
+    {
+      "id": 19225,
+      "title": "Approval of unilateral extension of ETS1 scope by Sweden",
+      "reference": "Ares(2026)8456971",
+      "actType": "DEC_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Climate action"
+      ],
+      "topicCodes": [
+        "CLIMA"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19225"
     },
     {
       "id": 14132,
@@ -7746,7 +7746,7 @@
       "id": 13202,
       "title": "Ecodesign requirements for space heaters and combination (review)",
       "reference": "Ares(2021)5597182",
-      "actType": "PROP_REG",
+      "actType": "REG",
       "stage": "ACTIVE",
       "topics": [
         "Energy"
@@ -8158,6 +8158,42 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/12131"
     },
     {
+      "id": 14804,
+      "title": "Legislative initiative on CO2 transportation infrastructure and markets",
+      "reference": "Ares(2025)6053715",
+      "actType": "PROP_REG",
+      "stage": "OPC_LAUNCHED",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2025-10-06T10:57:55Z",
+      "feedbackEnd": "2026-01-09T23:59:59Z",
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14804"
+    },
+    {
+      "id": 16034,
+      "title": "Update of the governance of the Energy Union and climate action",
+      "reference": "Ares(2025)10841273",
+      "actType": "PROP_REG",
+      "stage": "OPC_LAUNCHED",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2025-12-18T10:01:26Z",
+      "feedbackEnd": "2026-03-19T23:59:59Z",
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16034"
+    },
+    {
       "id": 18695,
       "title": "Hydrogen strategy",
       "reference": "Ares(2026)6682358",
@@ -8248,24 +8284,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17453"
     },
     {
-      "id": 16034,
-      "title": "Update of the governance of the Energy Union and climate action",
-      "reference": "Ares(2025)10841273",
-      "actType": "PROP_REG",
-      "stage": "OPC_LAUNCHED",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2025-12-18T10:01:26Z",
-      "feedbackEnd": "2026-03-19T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16034"
-    },
-    {
       "id": 17452,
       "title": "Energy efficiency legal framework post-2030",
       "reference": "Ares(2026)2948633",
@@ -8282,24 +8300,6 @@
       "feedbackEnd": "2026-06-12T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17452"
-    },
-    {
-      "id": 14804,
-      "title": "Legislative initiative on CO2 transportation infrastructure and markets",
-      "reference": "Ares(2025)6053715",
-      "actType": "PROP_REG",
-      "stage": "OPC_LAUNCHED",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2025-10-06T10:57:55Z",
-      "feedbackEnd": "2026-01-09T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14804"
     },
     {
       "id": 14165,
