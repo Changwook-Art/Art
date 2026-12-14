@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:50:24.401Z",
+  "generatedAt": "2026-12-14T22:14:23.350Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -22,7 +22,7 @@
   "failedTopics": [],
   "counts": {
     "total": 619,
-    "open": 5
+    "open": 7
   },
   "initiatives": [
     {
@@ -60,6 +60,42 @@
       "feedbackEnd": "2027-01-06T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17993"
+    },
+    {
+      "id": 19074,
+      "title": "Environmental Footprint methods – 2026 update",
+      "reference": "Ares(2026)7983512",
+      "actType": "DEC",
+      "stage": "PLANNING_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-14T09:51:52Z",
+      "feedbackEnd": "2027-01-11T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074"
+    },
+    {
+      "id": 19792,
+      "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions",
+      "reference": "Ares(2026)10534919",
+      "actType": "REG_DEL",
+      "stage": "ISC_WORKFLOW",
+      "topics": [
+        "Climate action"
+      ],
+      "topicCodes": [
+        "CLIMA"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-14T11:51:21Z",
+      "feedbackEnd": "2027-01-11T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792"
     },
     {
       "id": 14770,
@@ -278,24 +314,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19132"
     },
     {
-      "id": 19074,
-      "title": "Environmental Footprint methods – 2026 update",
-      "reference": "Ares(2026)7983512",
-      "actType": "DEC",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074"
-    },
-    {
       "id": 18668,
       "title": "Improved calculation methodology for collection rates of waste batteries and adaptation of collection targets",
       "reference": "Ares(2026)6641246",
@@ -492,24 +510,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17275"
-    },
-    {
-      "id": 17152,
-      "title": "Pollutants and their thresholds to be reported by the biggest industrial operators under the Regulation (EU) 2024/1244",
-      "reference": "Ares(2026)2281997",
-      "actType": "DEC_DEL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17152"
     },
     {
       "id": 16638,
@@ -2620,6 +2620,24 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1099"
     },
     {
+      "id": 17152,
+      "title": "Pollutants and their thresholds to be reported by the biggest industrial operators under the Regulation (EU) 2024/1244",
+      "reference": "Ares(2026)2281997",
+      "actType": "REG_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17152"
+    },
+    {
       "id": 14509,
       "title": "Electrical equipment - lead and cadmium in certain electric and electronic components (RoHS exemption)",
       "reference": "Ares(2025)468821",
@@ -3861,24 +3879,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19852"
-    },
-    {
-      "id": 19792,
-      "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions",
-      "reference": "Ares(2026)10534919",
-      "actType": "REG_DEL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Climate action"
-      ],
-      "topicCodes": [
-        "CLIMA"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792"
     },
     {
       "id": 19536,
