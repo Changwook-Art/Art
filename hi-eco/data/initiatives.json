@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:00:32.695Z",
+  "generatedAt": "2026-12-16T15:54:36.025Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,7 +21,7 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 619,
+    "total": 620,
     "open": 7
   },
   "initiatives": [
@@ -47,7 +47,7 @@
       "id": 19074,
       "title": "Environmental Footprint methods – 2026 update",
       "reference": "Ares(2026)7983512",
-      "actType": "DEC",
+      "actType": "RECO",
       "stage": "PLANNING_WORKFLOW",
       "topics": [
         "Environment"
@@ -150,6 +150,24 @@
       "feedbackEnd": "2027-03-09T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
+    },
+    {
+      "id": 20136,
+      "title": "Ecodesign requirements for sustainable and circular furniture",
+      "reference": "Ares(2026)11549078",
+      "actType": "REG_DEL",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20136"
     },
     {
       "id": 20038,
@@ -999,24 +1017,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17215"
     },
     {
-      "id": 14861,
-      "title": "List of non-OECD countries that are authorized to import certain non-hazardous waste from the EU",
-      "reference": "Ares(2025)7729795",
-      "actType": "REG_DEL",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": "2026-09-18T11:38:36Z",
-      "feedbackEnd": "2026-10-16T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14861"
-    },
-    {
       "id": 16093,
       "title": "Revision of EU rules to protect the marine environment",
       "reference": "Ares(2025)10998996",
@@ -1286,24 +1286,6 @@
       "feedbackEnd": "2026-03-25T23:59:59Z",
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17072"
-    },
-    {
-      "id": 14711,
-      "title": "Rules for the calculation and verification of average loss rates for sorted waste",
-      "reference": "Ares(2025)4387485",
-      "actType": "DIR_DEL",
-      "stage": "ISC_WORKFLOW",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": "2026-02-17T16:48:01Z",
-      "feedbackEnd": "2026-03-17T23:59:59Z",
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14711"
     },
     {
       "id": 14422,
@@ -2602,6 +2584,42 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1099"
     },
     {
+      "id": 14711,
+      "title": "Rules for the calculation and verification of average loss rates for sorted waste",
+      "reference": "Ares(2025)4387485",
+      "actType": "DEC_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14711"
+    },
+    {
+      "id": 14861,
+      "title": "List of non-OECD countries that are authorized to import certain non-hazardous waste from the EU",
+      "reference": "Ares(2025)7729795",
+      "actType": "REG_DEL",
+      "stage": "ADOPTION_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14861"
+    },
+    {
       "id": 17152,
       "title": "Pollutants and their thresholds to be reported by the biggest industrial operators under the Regulation (EU) 2024/1244",
       "reference": "Ares(2026)2281997",
@@ -2761,10 +2779,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13251"
     },
     {
-      "id": 13546,
-      "title": "Fitness check of how the Polluter Pays Principle is applied to the environment",
-      "reference": "Ares(2022)5662204",
-      "actType": "SWD",
+      "id": 11953,
+      "title": "RoHS exemption for lead as thermal stabiliser in polyvinyl chloride in certain in-vitro diagnostic medical devices",
+      "reference": "Ares(2019)5494084",
+      "actType": "DIR_DEL",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2776,7 +2794,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13546"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/11953"
     },
     {
       "id": 1912,
