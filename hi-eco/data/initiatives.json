@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:14:23.350Z",
+  "generatedAt": "2026-12-16T01:00:32.695Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -25,24 +25,6 @@
     "open": 7
   },
   "initiatives": [
-    {
-      "id": 19293,
-      "title": "Minimum performance standards for data centres in Europe",
-      "reference": "Ares(2026)8738685",
-      "actType": "PROP_REG",
-      "stage": "PLANNING_WORKFLOW",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": "2026-09-21T12:14:46Z",
-      "feedbackEnd": "2026-12-14T23:59:59Z",
-      "feedbackOpen": true,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19293"
-    },
     {
       "id": 17993,
       "title": "Exemption from the extended producer responsibility concerning urban wastewater treatment",
@@ -150,6 +132,24 @@
       "feedbackEnd": "2027-02-28T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17873"
+    },
+    {
+      "id": 16116,
+      "title": "Ecodesign requirements for sustainable and circular apparel textiles",
+      "reference": "Ares(2025)11080809",
+      "actType": "REG_DEL",
+      "stage": "PLANNING_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-15T08:18:12Z",
+      "feedbackEnd": "2027-03-09T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
     },
     {
       "id": 20038,
@@ -636,24 +636,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15595"
-    },
-    {
-      "id": 16116,
-      "title": "Ecodesign requirements for sustainable and circular apparel textiles",
-      "reference": "Ares(2025)11080809",
-      "actType": "REG_DEL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
     },
     {
       "id": 14859,
@@ -8156,6 +8138,24 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/12131"
+    },
+    {
+      "id": 19293,
+      "title": "Minimum performance standards for data centres in Europe",
+      "reference": "Ares(2026)8738685",
+      "actType": "PROP_REG",
+      "stage": "OPC_LAUNCHED",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2026-09-21T12:14:46Z",
+      "feedbackEnd": "2026-12-14T23:59:59Z",
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19293"
     },
     {
       "id": 14804,
