@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:54:36.025Z",
+  "generatedAt": "2026-12-17T11:33:05.242Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,8 +21,8 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 620,
-    "open": 7
+    "total": 621,
+    "open": 8
   },
   "initiatives": [
     {
@@ -98,6 +98,24 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770"
     },
     {
+      "id": 14364,
+      "title": "Revision of the Implementing Regulation on sustainability certification",
+      "reference": "Ares(2024)5309493",
+      "actType": "REG_IMPL",
+      "stage": "ISC_WORKFLOW",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-17T07:51:00Z",
+      "feedbackEnd": "2027-01-28T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364"
+    },
+    {
       "id": 19498,
       "title": "EU rules on biobased feedstock in plastic packaging",
       "reference": "Ares(2026)9620334",
@@ -150,6 +168,24 @@
       "feedbackEnd": "2027-03-09T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
+    },
+    {
+      "id": 20156,
+      "title": "Guidelines for implementing the rules on restrictions of packaging formats",
+      "reference": "Ares(2026)11615827",
+      "actType": "ACT",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156"
     },
     {
       "id": 20136,
@@ -2761,10 +2797,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14834"
     },
     {
-      "id": 13251,
-      "title": "Evaluation of the Environmental Liability Directive and of its implementation",
-      "reference": "Ares(2021)6654031",
-      "actType": "EVL",
+      "id": 11915,
+      "title": "RoHS exemption for hexavalent chromium as anticorrosion agent of carbon steel cooling system in absorption refrigerators",
+      "reference": "Ares(2019)5042663",
+      "actType": "DIR_DEL",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2776,7 +2812,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13251"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/11915"
     },
     {
       "id": 11953,
@@ -7939,24 +7975,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14463"
-    },
-    {
-      "id": 14364,
-      "title": "Revision of the Implementing Regulation on sustainability certification",
-      "reference": "Ares(2024)5309493",
-      "actType": "REG_IMPL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364"
     },
     {
       "id": 14167,
