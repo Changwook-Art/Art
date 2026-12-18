@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:33:05.242Z",
+  "generatedAt": "2026-12-18T11:05:43.917Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,8 +21,8 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 621,
-    "open": 8
+    "total": 622,
+    "open": 9
   },
   "initiatives": [
     {
@@ -78,6 +78,24 @@
       "feedbackEnd": "2027-01-11T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792"
+    },
+    {
+      "id": 20156,
+      "title": "Guidelines for implementing the rules on restrictions of packaging formats",
+      "reference": "Ares(2026)11615827",
+      "actType": "ACT",
+      "stage": "PLANNING_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-17T13:17:00Z",
+      "feedbackEnd": "2027-01-14T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156"
     },
     {
       "id": 14770,
@@ -170,10 +188,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
     },
     {
-      "id": 20156,
-      "title": "Guidelines for implementing the rules on restrictions of packaging formats",
-      "reference": "Ares(2026)11615827",
-      "actType": "ACT",
+      "id": 20159,
+      "title": "Lists of starting substances, compositions and constituents authorised in water for human consumption",
+      "reference": "Ares(2026)11641313",
+      "actType": "DEC_IMPL",
       "stage": "INIT_PLANNED",
       "topics": [
         "Environment"
@@ -185,7 +203,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20159"
     },
     {
       "id": 20136,
@@ -564,24 +582,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17275"
-    },
-    {
-      "id": 16638,
-      "title": "Standardisation on Packaging and Packaging Waste",
-      "reference": "Ares(2026)976191",
-      "actType": "REG_IMPL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16638"
     },
     {
       "id": 16572,
@@ -3860,6 +3860,24 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16552"
+    },
+    {
+      "id": 16638,
+      "title": "Standardisation on Packaging and Packaging Waste",
+      "reference": "Ares(2026)976191",
+      "actType": "REG_IMPL",
+      "stage": "ABANDONED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16638"
     },
     {
       "id": 13469,
