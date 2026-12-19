@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:05:43.917Z",
+  "generatedAt": "2026-12-19T10:35:58.920Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -3805,6 +3805,24 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/1036"
     },
     {
+      "id": 16638,
+      "title": "Standardisation on Packaging and Packaging Waste",
+      "reference": "Ares(2026)976191",
+      "actType": "REG_IMPL",
+      "stage": "ABANDONED",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16638"
+    },
+    {
       "id": 14420,
       "title": "Exemption under RoHS for cadmium in oxygen sensors",
       "reference": "Ares(2024)7100137",
@@ -3860,24 +3878,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16552"
-    },
-    {
-      "id": 16638,
-      "title": "Standardisation on Packaging and Packaging Waste",
-      "reference": "Ares(2026)976191",
-      "actType": "REG_IMPL",
-      "stage": "ABANDONED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16638"
     },
     {
       "id": 13469,
