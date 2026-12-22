@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:50:00.989Z",
+  "generatedAt": "2026-12-22T12:31:54.580Z",
   "sample": false,
   "source": "EU Have Your Say (ec.europa.eu/info/law/better-regulation)",
   "topics": [
@@ -21,8 +21,8 @@
   ],
   "failedTopics": [],
   "counts": {
-    "total": 622,
-    "open": 9
+    "total": 623,
+    "open": 12
   },
   "initiatives": [
     {
@@ -116,6 +116,24 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770"
     },
     {
+      "id": 19936,
+      "title": "European heatwave plan",
+      "reference": "Ares(2026)11021182",
+      "actType": "COMMUNIC",
+      "stage": "PLANNING_WORKFLOW",
+      "topics": [
+        "Environment"
+      ],
+      "topicCodes": [
+        "ENV"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-22T10:17:00Z",
+      "feedbackEnd": "2027-01-27T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936"
+    },
+    {
       "id": 14364,
       "title": "Revision of the Implementing Regulation on sustainability certification",
       "reference": "Ares(2024)5309493",
@@ -132,6 +150,42 @@
       "feedbackEnd": "2027-01-28T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364"
+    },
+    {
+      "id": 19592,
+      "title": "Revision of the production criteria for renewable fuels of non-biological origin",
+      "reference": "Ares(2026)9931329",
+      "actType": "REG_DEL",
+      "stage": "ISC_WORKFLOW",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-21T16:18:04Z",
+      "feedbackEnd": "2027-02-01T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592"
+    },
+    {
+      "id": 19515,
+      "title": "Merge of the methodologies for GHG emission savings for renewable fuels of non-biological origin and low-carbon fuels",
+      "reference": "Ares(2026)9722392",
+      "actType": "REG_DEL",
+      "stage": "ISC_WORKFLOW",
+      "topics": [
+        "Energy"
+      ],
+      "topicCodes": [
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": "2026-12-21T16:17:10Z",
+      "feedbackEnd": "2027-02-01T23:59:59Z",
+      "feedbackOpen": true,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19515"
     },
     {
       "id": 19498,
@@ -186,6 +240,27 @@
       "feedbackEnd": "2027-03-09T23:59:59Z",
       "feedbackOpen": true,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
+    },
+    {
+      "id": 20241,
+      "title": "Mid-term evaluation of the Social Climate Fund",
+      "reference": "Ares(2026)11841183",
+      "actType": "REPORT",
+      "stage": "INIT_PLANNED",
+      "topics": [
+        "Energy",
+        "Environment",
+        "Transport"
+      ],
+      "topicCodes": [
+        "ENV",
+        "ENER"
+      ],
+      "published": null,
+      "feedbackStart": null,
+      "feedbackEnd": null,
+      "feedbackOpen": false,
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20241"
     },
     {
       "id": 20159,
@@ -258,24 +333,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20016"
-    },
-    {
-      "id": 19936,
-      "title": "European heatwave plan",
-      "reference": "Ares(2026)11021182",
-      "actType": "COMMUNIC",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Environment"
-      ],
-      "topicCodes": [
-        "ENV"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936"
     },
     {
       "id": 19412,
@@ -2779,10 +2836,10 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14835"
     },
     {
-      "id": 14834,
-      "title": "Persistent organic pollutants: long-chain perfluorocarboxylic acids, their salts and related compounds.",
-      "reference": "Ares(2025)7122417",
-      "actType": "REG_DEL",
+      "id": 11917,
+      "title": "RoHS exemption for lead in solders and termination finishes in hand-held combustion engines",
+      "reference": "Ares(2019)5043759",
+      "actType": "DIR_DEL",
       "stage": "ADOPTION_WORKFLOW",
       "topics": [
         "Environment"
@@ -2794,7 +2851,7 @@
       "feedbackStart": null,
       "feedbackEnd": null,
       "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14834"
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/11917"
     },
     {
       "id": 11915,
@@ -7869,24 +7926,6 @@
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19593"
     },
     {
-      "id": 19592,
-      "title": "Revision of the production criteria for renewable fuels of non-biological origin",
-      "reference": "Ares(2026)9931329",
-      "actType": "REG_DEL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592"
-    },
-    {
       "id": 19573,
       "title": "Deletion of Art 2 & Annex B of Reg 838/2010 regarding EU cap on use-of-network charges that may be applied to generators",
       "reference": "Ares(2026)9916416",
@@ -7903,24 +7942,6 @@
       "feedbackEnd": null,
       "feedbackOpen": false,
       "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19573"
-    },
-    {
-      "id": 19515,
-      "title": "Merge of the methodologies for GHG emission savings for renewable fuels of non-biological origin and low-carbon fuels",
-      "reference": "Ares(2026)9722392",
-      "actType": "REG_DEL",
-      "stage": "INIT_PLANNED",
-      "topics": [
-        "Energy"
-      ],
-      "topicCodes": [
-        "ENER"
-      ],
-      "published": null,
-      "feedbackStart": null,
-      "feedbackEnd": null,
-      "feedbackOpen": false,
-      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19515"
     },
     {
       "id": 19315,
